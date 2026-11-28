@@ -34,6 +34,8 @@ Xbiblio reçoit les nouveautés en premier ; [Shelfie](https://github.com/Lkoubi
 
 ![Coverflow](images/defile-3d.png)
 
+![Musique](images/musique.png)
+
 ## Installer
 
 1. Téléchargez le fichier `Xbiblio-….zip` de la [dernière version](https://github.com/Lkoubiac/Xbiblio/releases/latest).
